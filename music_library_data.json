@@ -1,0 +1,21 @@
+{
+  "artistas": [
+    {"id":"art-001", "nombre":"Michael Jackson", "edad":50, "genero":"Masculino", "estilo":"Pop"},
+    {"id":"art-002", "nombre":"Adele", "edad":35, "genero":"Femenino", "estilo":"Soul"},
+    {"id":"art-003", "nombre":"Armando Hernández", "edad":78, "genero":"Masculino", "estilo":"Cumbia"},
+    {"id":"5bcc6a13-94db-49ba-9d6c-4f78b668fe73", "nombre":"Rodolfo Aicardi", "edad":50, "genero":"Masculino", "estilo":"Cumbia"}
+  ],
+  "canciones": [
+    {"id":"song-01", "titulo":"Billie Jean", "duracion":294, "reproducciones":1500000000, "album":"Thriller", "artistId":"art-001"},
+    {"id":"song-02", "titulo":"Thriller", "duracion":357, "reproducciones":980000000, "album":"Thriller", "artistId":"art-001"},
+    {"id":"song-03", "titulo":"Hello", "duracion":295, "reproducciones":3000000000, "album":"25", "artistId":"art-002"},
+    {"id":"song-05", "titulo":"La Zenaida", "duracion":245, "reproducciones":5000000, "album":"Éxitos de Oro", "artistId":"art-003"},
+    {"id":"song-06", "titulo":"Loquito Por Ti", "duracion":210, "reproducciones":8000000, "album":"Tropicalísimo", "artistId":"art-003"},
+    {"id":"cfee1c7e-1872-4f3b-a9b9-90b00d050db1", "titulo":"Linda Muchachita", "duracion":330, "reproducciones":1000000, "album":"Cumbias", "artistId":"5bcc6a13-94db-49ba-9d6c-4f78b668fe73"}
+  ],
+  "playlists": [
+    {"id":"pl-001", "nombre":"Leyendas Internacionales", "songs":["song-01","song-03"]},
+    {"id":"pl-002", "nombre":"Fiesta Decembrina", "songs":["song-05","song-06"]},
+    {"id":"df5de014-3184-489e-a274-0616f4f254d1", "nombre":"Cumbias", "songs":["song-05","song-06"]}
+  ]
+}
